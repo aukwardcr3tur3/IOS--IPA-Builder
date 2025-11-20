@@ -1,0 +1,5 @@
+{
+  "name": "Cloud IPA Builder",
+  "description": "Generate build configurations and scripts for creating iOS IPA files without needing a local macOS or Xcode setup. This tool guides you through the process and uses AI to create a ready-to-use Fastlane configuration for cloud-based CI/CD services.",
+  "requestFramePermissions": []
+}
